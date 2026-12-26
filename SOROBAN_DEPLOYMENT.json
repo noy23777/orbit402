@@ -1,0 +1,26 @@
+{
+  "network": "stellar:testnet",
+  "protocolVersion": 30,
+  "deployedAt": "2026-12-26T06:57:00Z",
+  "contractName": "orbit402-budget-policy",
+  "sorobanSdkVersion": "30.1.0",
+  "stellarCliVersion": "30.1.0",
+  "wasmSizeBytes": 6661,
+  "wasmHash": "030b628f79048cd32f1ee0dbcf7d85a25b1cae88a5f266e7b35ffeb8c8776c4d",
+  "contractId": "CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN",
+  "stellarLabUrl": "https://lab.stellar.org/r/testnet/contract/CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN",
+  "stellarExpertContractUrl": "https://stellar.expert/explorer/testnet/contract/CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN",
+  "transactions": {
+    "wasmUpload": "https://stellar.expert/explorer/testnet/tx/a430fc2321e4772f7173db725ebdec4e30c336de247958a66b07f72c3739b2f3",
+    "contractDeploy": "https://stellar.expert/explorer/testnet/tx/d3e350c9e86d1ad9a5abf8cc54674654e94676cd6fa56452278e62aa2dc7a1a2",
+    "initPolicy": "https://stellar.expert/explorer/testnet/tx/b4457316e58e49d240de5464a42bb32427b8fbe95f7cc857afac1f7696dd4802",
+    "authorizeSpend": "https://stellar.expert/explorer/testnet/tx/dfd33bdf8718b8729048efdf900e304b16fe5334df710066a6d9b069191d1980"
+  },
+  "verifiedOnChainState": {
+    "ownerAndAgent": "GDYWCSINTFROBRAROQSWEGDYQYS2UD467WMXFL5NBFJ6YJNNWRJDLPZD",
+    "maxPerRequestStroops": "500000",
+    "totalBudgetStroops": "2000000",
+    "authorizedSpendStroops": "500000",
+    "remainingBudgetStroops": "1500000"
+  }
+}

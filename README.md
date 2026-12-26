@@ -58,6 +58,13 @@ sequenceDiagram
 All proofs below were generated live against **Stellar Testnet Protocol 30 ("Bell")** by `npm run proof:testnet` and recorded verbatim in [TESTNET_PROOF.json](./TESTNET_PROOF.json).
 
 - **Network**: `stellar:testnet` (Protocol `30`, Native XLM SAC `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`)
+- **Live Soroban Budget Policy Smart Contract (`soroban-sdk 30.1.0`, `6,661 bytes` WASM)**:
+  - **Contract ID**: [`CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN`](https://lab.stellar.org/r/testnet/contract/CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN) ([Stellar Expert](https://stellar.expert/explorer/testnet/contract/CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN))
+  - **WASM Upload TX**: [`a430fc2321e4...c3739b2f3`](https://stellar.expert/explorer/testnet/tx/a430fc2321e4772f7173db725ebdec4e30c336de247958a66b07f72c3739b2f3)
+  - **Contract Deploy TX**: [`d3e350c9e86d...2dc7a1a2`](https://stellar.expert/explorer/testnet/tx/d3e350c9e86d1ad9a5abf8cc54674654e94676cd6fa56452278e62aa2dc7a1a2)
+  - **On-Chain `init_policy` TX** (`max_per_request: 0.05 XLM`, `total_budget: 0.20 XLM`, emitted `policy_init` event): [`b4457316e58e...96dd4802`](https://stellar.expert/explorer/testnet/tx/b4457316e58e49d240de5464a42bb32427b8fbe95f7cc857afac1f7696dd4802)
+  - **On-Chain `authorize_spend` TX** (`0.05 XLM` for `tech_audit`, remaining `0.15 XLM`, emitted `spend_auth` event): [`dfd33bdf8718...9191d1980`](https://stellar.expert/explorer/testnet/tx/dfd33bdf8718b8729048efdf900e304b16fe5334df710066a6d9b069191d1980)
+  - Full deployment receipt: [SOROBAN_DEPLOYMENT.json](./SOROBAN_DEPLOYMENT.json)
 - **Facilitator Fee-Bump Sponsor**: [`GDYWCSINTFROBRAROQSWEGDYQYS2UD467WMXFL5NBFJ6YJNNWRJDLPZD`](https://stellar.expert/explorer/testnet/account/GDYWCSINTFROBRAROQSWEGDYQYS2UD467WMXFL5NBFJ6YJNNWRJDLPZD)
 - **Facilitator Channel Account**: [`GDREZQKB67F3AK6YDTYKHH2YAP66IRSWHN7MYBM6OY7ZFUGJXTDWZZKK`](https://stellar.expert/explorer/testnet/account/GDREZQKB67F3AK6YDTYKHH2YAP66IRSWHN7MYBM6OY7ZFUGJXTDWZZKK)
 - **Merchant Receiver**: [`GCXVUKCZFUHK2KEAKL7XPTFR6SMXPFBKUDB2L4F6H3OCOVO2Q32J2WX5`](https://stellar.expert/explorer/testnet/account/GCXVUKCZFUHK2KEAKL7XPTFR6SMXPFBKUDB2L4F6H3OCOVO2Q32J2WX5)
