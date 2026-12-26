@@ -26,11 +26,17 @@ jobs:
         with:
           targets: wasm32v1-none
 
-      - name: Run Soroban unit tests
-        run: cargo test --locked || cargo test
+      - name: Install official stellar-cli v30.1.0
+        run: |
+          curl -fsSL https://github.com/stellar/stellar-cli/releases/download/v30.1.0/stellar-cli-30.1.0-x86_64-unknown-linux-gnu.tar.gz \
+            | tar -xz -C /usr/local/bin stellar
+          stellar --version
 
-      - name: Build optimized Soroban WASM
-        run: cargo build --target wasm32v1-none --release
+      - name: Run Soroban unit tests
+        run: cargo test
+
+      - name: Build optimized Soroban WASM with stellar-cli v30.1.0
+        run: stellar contract build
 
       - name: Verify WASM artifact size
         run: ls -lh target/wasm32v1-none/release/orbit402_budget_policy.wasm
