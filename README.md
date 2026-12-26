@@ -4,7 +4,13 @@
 
 Built for **DoraHacks — Stellar Hacks: Full Orbit**.
 
-Orbit402 enables autonomous AI agents and MCP clients to discover, policy-check, and pay for live HTTP APIs per call using the official **x402 v2 protocol** (`@x402/core`, `@x402/hono`, `@x402/stellar`, `@x402/fetch`) on **Stellar Testnet Native XLM SAC** (`CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`) — with **Fee-Bump sponsored transactions (0 stroops gas paid by the agent)** and **pre-sign cryptographic spend-cap guardrails**.
+- **Live Judge Sandbox (Cloudflare Workers Edge)**: https://orbit402.usesitemirror.com/
+- **85s 1080p Live Demo Video (GitHub Release v1.0.0)**: https://github.com/noy23777/orbit402/releases/download/v1.0.0/orbit402_demo_1080p.mp4
+- **Deployed Soroban Budget Policy Smart Contract (`soroban-sdk 30.1.0`)**: [`CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN`](https://lab.stellar.org/r/testnet/contract/CD4FMJMKY74U22OKYIQCATD3AHKAVPUPYNJ6EW6P6FB5C2MYGDV42VJN)
+- **Live Edge Zero-Gas Settlement TX Proof (`10000.00 -> 9999.95 XLM`, `0 stroops` agent gas)**: [`9a17a02e73ea...269b6372`](https://stellar.expert/explorer/testnet/tx/9a17a02e73eae1d866ab8b7fef803d9026c1d411bc5967b7717340d2269b6372)
+- **x402 v2 Discovery Manifest**: https://orbit402.usesitemirror.com/.well-known/x402
+
+Orbit402 enables autonomous AI agents and MCP clients to discover, policy-check, and pay for live HTTP APIs per call using the official **x402 v2 protocol** (`@x402/core`, `@x402/hono`, `@x402/stellar`, `@x402/fetch`) and a zero-dependency WebCrypto Cloudflare Edge Worker (`edge-worker/worker.mjs`) on **Stellar Testnet Protocol 30 ("Bell")** — with **Fee-Bump sponsored transactions (0 stroops gas paid by the agent)** and **pre-sign cryptographic + on-chain Soroban spend-cap guardrails**.
 
 ---
 
