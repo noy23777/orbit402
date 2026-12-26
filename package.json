@@ -1,0 +1,33 @@
+{
+  "name": "orbit402",
+  "version": "1.0.0",
+  "description": "Orbit402 — Autonomous AI-Agent x402 Micropayment Gateway & Spend-Cap Guardrail on Stellar Testnet (Protocol 30)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:worker": "node scripts/build-worker.mjs",
+    "build:mcp": "esbuild packages/mcp-server/index.ts --bundle --format=esm --platform=node --packages=external --outfile=dist/mcp-server.mjs",
+    "build": "npm run build:worker && npm run build:mcp",
+    "setup:testnet": "node scripts/setup-testnet.mjs",
+    "proof:testnet": "node --env-file=.env scripts/e2e-testnet-proof.mjs",
+    "dev:local": "node --env-file=.env scripts/local-server.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0",
+    "@x402/core": "2.35.0",
+    "@x402/fetch": "2.35.0",
+    "@x402/hono": "2.35.0",
+    "@x402/stellar": "2.35.0",
+    "hono": "^4.13.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

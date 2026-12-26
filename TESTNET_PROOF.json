@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-26T06:44:52.228Z",
+  "network": "stellar:testnet",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "xlmSacContractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "facilitator": {
+    "feeBumpMode": "channel-plus-sponsor",
+    "sponsorPublicKey": "GDYWCSINTFROBRAROQSWEGDYQYS2UD467WMXFL5NBFJ6YJNNWRJDLPZD",
+    "channelPublicKey": "GDREZQKB67F3AK6YDTYKHH2YAP66IRSWHN7MYBM6OY7ZFUGJXTDWZZKK",
+    "merchantPublicKey": "GCXVUKCZFUHK2KEAKL7XPTFR6SMXPFBKUDB2L4F6H3OCOVO2Q32J2WX5",
+    "areFeesSponsored": true
+  },
+  "ephemeralAgent": {
+    "publicKey": "GCN3ZJL2WOPN6WM3MDQJASUVTNPU2EH3HPDBHJM2VH6BNXJNM5UOCQMJ",
+    "explorerAccountUrl": "https://stellar.expert/explorer/testnet/account/GCN3ZJL2WOPN6WM3MDQJASUVTNPU2EH3HPDBHJM2VH6BNXJNM5UOCQMJ",
+    "friendbotTxHash": "1f428f8edd3fdedcf77af62202fb45939bf84ad3873ec81af8c4445dc5baf828",
+    "friendbotExplorerTxUrl": "https://stellar.expert/explorer/testnet/tx/1f428f8edd3fdedcf77af62202fb45939bf84ad3873ec81af8c4445dc5baf828",
+    "initialBalanceXlm": "10000.0000000",
+    "finalBalanceXlm": "9999.9200000",
+    "totalToolSpendXlm": "0.0800000",
+    "expectedFinalBalanceXlm": "9999.9200000",
+    "cumulativeZeroGasVerified": true
+  },
+  "discoveryResourceCount": 3,
+  "verifiedSettlements": [
+    {
+      "tool": "ledger-pulse",
+      "endpoint": "GET /api/tools/ledger-pulse",
+      "priceXlm": "0.01",
+      "priceStroops": "100000",
+      "txHash": "7fc36d3803c59d528aa400e65e8d4df577f11023980af28e5e875aa8174e1eee",
+      "explorerTxUrl": "https://stellar.expert/explorer/testnet/tx/7fc36d3803c59d528aa400e65e8d4df577f11023980af28e5e875aa8174e1eee",
+      "payer": "GCN3ZJL2WOPN6WM3MDQJASUVTNPU2EH3HPDBHJM2VH6BNXJNM5UOCQMJ",
+      "agentGasPaidStroops": "0",
+      "zeroGasVerified": true,
+      "exactDebitXlm": "0.0100000",
+      "protocolVersion": 30,
+      "latestLedger": 6448761
+    },
+    {
+      "tool": "extract-table",
+      "endpoint": "POST /api/tools/extract-table",
+      "priceXlm": "0.02",
+      "priceStroops": "200000",
+      "txHash": "86fcba22adb92a0ae373892825fe0b3370a8ba2aa9f491ef315e90a1d4b66cbf",
+      "explorerTxUrl": "https://stellar.expert/explorer/testnet/tx/86fcba22adb92a0ae373892825fe0b3370a8ba2aa9f491ef315e90a1d4b66cbf",
+      "payer": "GCN3ZJL2WOPN6WM3MDQJASUVTNPU2EH3HPDBHJM2VH6BNXJNM5UOCQMJ",
+      "agentGasPaidStroops": "0",
+      "zeroGasVerified": true,
+      "exactDebitXlm": "0.0200000",
+      "extractedRows": 2
+    },
+    {
+      "tool": "tech-audit",
+      "endpoint": "POST /api/tools/tech-audit",
+      "priceXlm": "0.05",
+      "priceStroops": "500000",
+      "txHash": "212d0b2fe4fad66dabd2d1d16bc2ec79a217f4ecaac0f644bf6d6d81939385bb",
+      "explorerTxUrl": "https://stellar.expert/explorer/testnet/tx/212d0b2fe4fad66dabd2d1d16bc2ec79a217f4ecaac0f644bf6d6d81939385bb",
+      "payer": "GCN3ZJL2WOPN6WM3MDQJASUVTNPU2EH3HPDBHJM2VH6BNXJNM5UOCQMJ",
+      "agentGasPaidStroops": "0",
+      "zeroGasVerified": true,
+      "exactDebitXlm": "0.0500000",
+      "auditedUrl": "https://stellar.org/",
+      "detectedTechStack": [
+        "Cloudflare Edge",
+        "Next.js",
+        "HubSpot",
+        "Stellar Ecosystem"
+      ],
+      "securityScore": 25
+    }
+  ],
+  "policyGuardrailProof": {
+    "blockedByPolicy": true,
+    "verdict": "DENY",
+    "code": "EXCEEDS_PER_REQUEST_CAP",
+    "reason": "Requested 0.05 XLM exceeds per-request cap of 0.01 XLM.",
+    "traceHash": "3be23448a52be7cfe13b834e54b97dee902f1b7f248cd3fc54ce487a88bc23a0",
+    "signaturesCreated": 0,
+    "stroopsSpent": "0"
+  }
+}

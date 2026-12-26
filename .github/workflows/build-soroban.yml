@@ -1,0 +1,42 @@
+name: Build Soroban Budget Policy Contract
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "contracts/budget-policy/**"
+      - ".github/workflows/build-soroban.yml"
+  pull_request:
+    paths:
+      - "contracts/budget-policy/**"
+  workflow_dispatch:
+
+jobs:
+  build-wasm:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: contracts/budget-policy
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain with wasm32v1-none target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32v1-none
+
+      - name: Run Soroban unit tests
+        run: cargo test --locked || cargo test
+
+      - name: Build optimized Soroban WASM
+        run: cargo build --target wasm32v1-none --release
+
+      - name: Verify WASM artifact size
+        run: ls -lh target/wasm32v1-none/release/orbit402_budget_policy.wasm
+
+      - name: Upload compiled Soroban WASM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: orbit402-budget-policy-wasm
+          path: contracts/budget-policy/target/wasm32v1-none/release/orbit402_budget_policy.wasm
